@@ -4,7 +4,7 @@ Mihomo / OpenClash MRS 规则集。源文件为文本（domain behavior），`.m
 
 ## 规则集
 
-- `adblock-cn`：国内去广告域名（穿山甲/字节、阿里妈妈、百度联盟、优量汇素材、快手广告、友盟等），79 条。
+- `adblock-cn`：国内去广告域名（穿山甲/字节、阿里妈妈、百度联盟、优量汇素材、快手广告、友盟等），79 条。每星期维护一次。
 
 ## OpenClash / Mihomo 用法
 
