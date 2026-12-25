@@ -1,6 +1,6 @@
 # mrs-rules
 
-Mihomo / OpenClash MRS 规则集。源文件为文本（domain behavior），GitHub Actions 自动转换成 `.mrs` 并发布到 `release` 分支。
+Mihomo / OpenClash MRS 规则集。源文件为文本（domain behavior），`.mrs` 由 Mihomo 转换后随仓库发布。
 
 ## 规则集
 
@@ -15,7 +15,7 @@ rule-providers:
     behavior: domain
     format: mrs
     path: ./ruleset/adblock-cn.mrs
-    url: https://fastly.jsdelivr.net/gh/microyin715/mrs-rules@release/adblock-cn.mrs
+    url: https://fastly.jsdelivr.net/gh/microyin715/mrs-rules@main/adblock-cn.mrs
     interval: 86400
 
 rules:
