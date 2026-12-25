@@ -5,6 +5,7 @@ Mihomo / OpenClash MRS 规则集。源文件为文本（domain behavior），`.m
 ## 规则集
 
 - `adblock-cn`：国内去广告域名（穿山甲/字节、阿里妈妈、百度联盟、优量汇素材、快手广告、友盟等），79 条。每星期维护一次。
+- `adblock.sgmodule`：小火箭（Shadowrocket）去广告模块公开版，102 条 REJECT + 8 条 DIRECT（农行/微信/QQ），含红果 Map Local，MITM 仅 `*.snssdk.com`。直连：https://fastly.jsdelivr.net/gh/microyin715/mrs-rules@main/adblock.sgmodule
 
 ## OpenClash / Mihomo 用法
 
