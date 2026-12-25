@@ -1,0 +1,30 @@
+# 国内去广告域名（Mihomo MRS 源文件，domain behavior）
+# +. 表示含子域名；无前缀为精确域名
++.pangolin-sdk-toutiao.com
++.pangolin-sdk-toutiao-b.com
++.pangolin-sdk-toutiao1.com
++.pglstatp-toutiao.com
++.pglstatp-toutiao-b.com
++.mon.toutiaocloud.com
++.mon.toutiaocloud.net
+ads3-normal.zijieapi.com
+ads5-normal.zijieapi.com
+ads3-normal-lf.zijieapi.com
+ads5-normal-lf.zijieapi.com
+ads3-normal-hl.zijieapi.com
+ads5-normal-hl.zijieapi.com
+i.snssdk.com
+is.snssdk.com
+zlink.ugsdk.cn
++.alimama.com
++.mmstat.com
++.mobads.baidu.com
++.cpro.baidu.com
++.pos.baidu.com
++.union.baidu.com
++.adsmind.gdtimg.com
++.pgdt.gtimg.cn
++.ksad.ksapisrv.com
++.ad.ksapisrv.com
++.umeng.com
++.umengcloud.com
