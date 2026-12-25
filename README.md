@@ -25,3 +25,5 @@ rules:
 把 `RULE-SET,adblock-cn,REJECT` 放在代理/直连通用规则之前。
 
 说明：与正片同域名下发的信息流广告，域名规则拦不掉，只能拦广告 SDK 与广告域名。`gdt.qq.com` 未加入（与微信/QQ 冲突）。
+
+文本源直连：https://raw.githubusercontent.com/microyin715/mrs-rules/main/adblock-cn.txt
